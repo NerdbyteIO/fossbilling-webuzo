@@ -89,3 +89,7 @@ All trademarks and product names are the property of their respective owners.
 ## Special Thanks
 
 Special thanks to the Webuzo and Softaculous team for providing a developer license. Their support makes proper development, testing, and integration validation possible.
+
+## ☕ Support
+
+https://buymeacoffee.com/devjsonio
