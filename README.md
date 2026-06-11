@@ -52,7 +52,7 @@ GitHub is maintained as a read-only mirror for visibility and discovery.
 
 Primary Repository:
 
-- https://codeberg.org/NerdByte/fossbilling-webuzo
+- https://codeberg.org/nerdbyteio/fossbilling-webuzo
 
 ---
 
