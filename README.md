@@ -1,6 +1,9 @@
-<!-- NerdByte Branding -->
+<!-- NerdByte Labs Branding -->
+
 <p align="center">
-  <img src="https://github.com/NerdbyteIO/.github/blob/main/NerdByte-03.png?raw=true" alt="NerdByte Logo" height="150">
+
+  <img src="https://codeberg.org/nerdbytelabs/.profile/media/branch/main/assets/NerdByteLabs.png" alt="NerdByte Labs Text Logo" width="750">
+
 </p>
 
 <p align="center">
